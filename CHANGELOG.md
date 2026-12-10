@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## v0.1.1
+
+- Refresh Go to 1.27.5 and govulncheck to v1.10.0. Document independently verified Go 1.11 source compatibility in module mode.
 
 - Retire the superseded Gitea GitHub mirror workflow. Public mirrors use the authenticated local sync helper.
 
